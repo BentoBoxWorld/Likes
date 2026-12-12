@@ -1,6 +1,10 @@
 # Likes Addon
+
+<!-- BentoBox stats badges: https://download.bentobox.world/admin (Badges tab) -->
+[![Servers](https://download.bentobox.world/badge/Likes/servers.svg)](https://download.bentobox.world/) [![Downloads](https://download.bentobox.world/badge/Likes/downloads.svg)](https://download.bentobox.world/) [![Minecraft](https://download.bentobox.world/badge/Likes/mc.svg)](https://download.bentobox.world/)
+
 [![Discord](https://img.shields.io/discord/272499714048524288.svg?logo=discord)](https://discord.bentobox.world)
-[![Build Status](https://ci.codemc.org/buildStatus/icon?job=BentoBoxWorld/Likes)](https://ci.codemc.org/job/BentoBoxWorld/job/Likes/)
+[![Build Status](https://ci.codemc.io/buildStatus/icon?job=BentoBoxWorld/Likes)](https://ci.codemc.io/job/BentoBoxWorld/job/Likes/)
 [:page_facing_up:](https://docs.bentobox.world/en/latest/addons/Likes/)
 
 This is Likes Addon that allows to give Like and Dislike to other player islands. 
@@ -9,7 +13,7 @@ This is Likes Addon that allows to give Like and Dislike to other player islands
 
 You can download it from [Release tab](https://github.com/BentoBoxWorld/Likes/releases)
 
-Or you can try **nightly builds** where you can check and test new features that will be implemented in next release from [Jenkins Server](https://ci.codemc.org/job/BentoBoxWorld/job/Likes/lastStableBuild/).
+Or you can try **nightly builds** where you can check and test new features that will be implemented in next release from [Jenkins Server](https://ci.codemc.io/job/BentoBoxWorld/job/Likes/lastStableBuild/).
 
 If you like this addon but something is missing or is not working as you want, you can always submit an [Issue request](https://github.com/BentoBoxWorld/Likes/issues) or get a support in Discord [BentoBox ![icon](https://avatars2.githubusercontent.com/u/41555324?s=15&v=4)](https://discord.bentobox.world)
 
