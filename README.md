@@ -3,7 +3,7 @@
 <!-- BentoBox stats badges: https://download.bentobox.world/admin (Badges tab) -->
 [![Servers](https://download.bentobox.world/badge/Likes/servers.svg)](https://download.bentobox.world/) [![Downloads](https://download.bentobox.world/badge/Likes/downloads.svg)](https://download.bentobox.world/) [![Minecraft](https://download.bentobox.world/badge/Likes/mc.svg)](https://download.bentobox.world/)
 
-[![Discord](https://img.shields.io/discord/272499714048524288.svg?logo=discord)](https://discord.bentobox.world)
+[![Discord](https://discord.com/api/guilds/272499714048524288/widget.png?style=shield)](https://discord.bentobox.world)
 [![Build Status](https://ci.codemc.io/buildStatus/icon?job=BentoBoxWorld/Likes)](https://ci.codemc.io/job/BentoBoxWorld/job/Likes/)
 [:page_facing_up:](https://docs.bentobox.world/en/latest/addons/Likes/)
 
